@@ -36,14 +36,6 @@ This project was originally developed independently as an academic project and l
 
 ## Project Status
 
-This is an academic portfolio prototype rather than a production financial application.
+This repository contains the primary application source code from an academic React Native prototype and is presented as a technical portfolio sample rather than a production financial application.
 
-Transaction data is currently stored in application memory and resets when the application restarts. The project does not currently include user authentication, permanent database storage, bank integrations, or financial-data encryption.
-
-## Running the Project
-
-1. Clone the repository.
-2. Install the project dependencies:
-
-   ```bash
-   npm install
+Transaction data is stored in application memory and resets when the application restarts. The project does not currently include user authentication, permanent database storage, bank integrations, or financial-data encryption.
